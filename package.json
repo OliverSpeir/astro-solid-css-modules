@@ -1,0 +1,29 @@
+{
+  "name": "astro-solid-css-modules",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@ark-ui/solid": "^5.19.0",
+    "@astrojs/check": "^0.9.4",
+    "@astrojs/solid-js": "^5.1.0",
+    "astro": "^5.13.2",
+    "solid-js": "^1.9.9"
+  },
+  "devDependencies": {
+    "lightningcss": "^1.30.1",
+    "typescript": "^5.9.2",
+    "typescript-plugin-css-modules": "^5.2.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp"
+    ]
+  }
+}
